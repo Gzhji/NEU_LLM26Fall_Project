@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>NEU-Seattle, INFO 7375-11: Semantic Intelligence in Large Language Models</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="course-header">
+      <h1>INFO 7375-11: Semantic Intelligence in Large Language Models</h1>
+      <section class="instructors" aria-label="Course instructors and teaching assistants">
+        <div class="instructor-details">
+          <p><span class="team-role">Instructor:</span><a href="https://gzhji.github.io/index.html">Guanzhou Ji</a></p>
+          <p>
+            <span class="team-role">Teaching Assistant(s):</span>
+            <a href="https://www.linkedin.com/in/xiaoya-wang/">Xiaoya Wang</a>
+            <span class="name-separator" aria-hidden="true">,</span>
+            <a href="https://www.linkedin.com/in/lasyapriyakatkam/">Lasya Priya Patkam</a>
+          </p>
+        </div>
+      </section>
+      <p class="department"><a href="https://coe.northeastern.edu/academics-experiential-learning/academic-departments/ise/">Software Engineering and Information Systems (SEIS)</a></p>
+      <p class="institution">Northeastern University, Seattle</p>
+      <p class="intro">2026 Fall: Final Projects</p>
+    </header>
+
+    <section aria-label="Final project showcase">
+      <div class="section-heading">
+        <p class="project-count" id="project-count"></p>
+      </div>
+      <div class="project-grid" id="project-grid"></div>
+    </section>
+  </main>
+
+  <script src="projects-data.js"></script>
+  <script>
+    const projects = window.PROJECTS;
+    const projectGrid = document.querySelector("#project-grid");
+    const projectCount = document.querySelector("#project-count");
+    projectCount.textContent = `${projects.length} ${projects.length === 1 ? "project" : "projects"}`;
+
+    if (projects.length === 0) {
+      const emptyState = document.createElement("p");
+      emptyState.textContent = "No student folders were found in the demo folder.";
+      projectGrid.append(emptyState);
+    }
+
+    for (const project of projects) {
+      const card = document.createElement("article");
+      card.className = "project-card";
+
+      let media;
+      if (project.video) {
+        media = document.createElement("video");
+        media.controls = true;
+        media.preload = "metadata";
+        media.playsInline = true;
+        media.src = project.video
+          .split("/")
+          .map((segment) => encodeURIComponent(segment))
+          .join("/");
+        media.setAttribute("aria-label", `${project.title || project.student} project video`);
+      } else {
+        media = document.createElement("div");
+        media.className = "video-placeholder";
+        media.setAttribute("role", "status");
+        media.textContent = "No video found for this project.";
+      }
+
+      const info = document.createElement("div");
+      info.className = "project-info";
+
+      const title = document.createElement("h3");
+      title.textContent = project.title || "Project title not provided";
+
+      const student = document.createElement("p");
+      student.className = "student";
+
+      const name = document.createElement("span");
+      name.textContent = project.student;
+
+      student.append(name);
+      info.append(title, student);
+      card.append(media, info);
+      projectGrid.append(card);
+    }
+  </script>
+</body>
+</html>
