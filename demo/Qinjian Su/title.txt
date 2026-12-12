@@ -1,0 +1,2 @@
+Fooled by Coincidence? Measuring and Mitigating Distractor Susceptibility in
+LLM Agents for Root Cause Analysis
