@@ -2,7 +2,7 @@ window.PROJECTS = [
   {
     "student": "Aditi Kela",
     "title": "TravelScout: Plan, Execute, Write. A Grounded Group Trip Chatbot with Controllable Memory",
-    "video": "demo/Aditi Kela/Screen Recording 2026-12-07 at 1.15.41\u202fPM.mp4"
+    "video": "demo/Aditi Kela/demo.mp4"
   },
   {
     "student": "Jason Wang",
