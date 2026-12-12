@@ -25,12 +25,10 @@
       <p class="department"><a href="https://coe.northeastern.edu/academics-experiential-learning/academic-departments/ise/">Software Engineering and Information Systems (SEIS)</a></p>
       <p class="institution">Northeastern University, Seattle</p>
       <p class="intro">2026 Fall: Final Projects</p>
+      <p class="course-description">While general-purpose Large Language Models (LLMs) excel at broad conversational tasks, they often lack the precise knowledge, reasoning, or behavioral constraints required for specialized applications (e.g., domain-specific tutoring, technical documentation assistants, interactive storytelling agents, or workflow automation tools).Techniques covered include Knowledge Augmentation &amp; Retrieval (RAG, vector databases, advanced context retrieval); Model Adaptation &amp; Fine-Tuning (SFT, PEFT/LoRA); Model Optimization &amp; Distillation (quantization and pruning); and Agentic Workflows &amp; Tool Use (multi-turn reasoning, external API integrations, and ReAct agents).</p>
     </header>
 
     <section aria-label="Final project showcase">
-      <div class="section-heading">
-        <p class="project-count" id="project-count"></p>
-      </div>
       <div class="project-grid" id="project-grid"></div>
     </section>
   </main>
@@ -39,8 +37,6 @@
   <script>
     const projects = window.PROJECTS;
     const projectGrid = document.querySelector("#project-grid");
-    const projectCount = document.querySelector("#project-count");
-    projectCount.textContent = `${projects.length} ${projects.length === 1 ? "project" : "projects"}`;
 
     if (projects.length === 0) {
       const emptyState = document.createElement("p");

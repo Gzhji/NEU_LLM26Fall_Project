@@ -69,8 +69,21 @@ h1 {
   text-align: center;
 }
 
+.course-description {
+  max-width: 820px;
+  margin: 12px auto 0;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.65;
+  text-align: center;
+}
+
+.course-description + .course-description {
+  margin-top: 8px;
+}
+
 .institution {
-  margin: 0 auto;
+  margin: 8px auto 0;
   color: #000000;
   font-size: 1.2rem;
   letter-spacing: 0.035em;
@@ -78,7 +91,7 @@ h1 {
 }
 
 .department {
-  margin: 18px auto 4px;
+  margin: 8px auto 0;
   font-size: 1.2rem;
   text-align: center;
 }
@@ -116,7 +129,7 @@ h1 {
 
 .instructor-details {
   display: grid;
-  gap: 2px;
+  gap: 8px;
 }
 
 .instructor-details p {
@@ -145,23 +158,6 @@ h1 {
 
 .team-role {
   color: #8b0000;
-  font-weight: 650;
-}
-
-.section-heading {
-  display: flex;
-  justify-content: flex-start;
-  align-items: end;
-  gap: 16px;
-  margin-bottom: 16px;
-}
-
-.project-count {
-  margin: 0;
-  padding-left: 11px;
-  border-left: 3px solid var(--accent);
-  color: var(--ink);
-  font-size: 0.95rem;
   font-weight: 650;
 }
 
