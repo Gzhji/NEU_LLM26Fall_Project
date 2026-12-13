@@ -62,24 +62,52 @@ h1 {
   max-width: 780px;
   margin: 0 auto 16px;
   color: var(--ink);
-  font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+  font-size: 1.35rem;
   font-weight: 700;
   letter-spacing: -0.02em;
   text-align: left;
 }
 
+.showcase-intro .intro {
+  max-width: 900px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--line);
+  text-align: center;
+}
+
+.semester-heading {
+  max-width: 900px;
+  margin: 32px auto 10px;
+  padding: 0 0 10px;
+  border-bottom: 2px solid var(--line);
+  color: var(--ink);
+  font-size: 1.35rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.semester-heading span {
+  display: block;
+  margin-top: 4px;
+  color: #8b0000;
+  font-size: 1.05rem;
+  font-weight: 700;
+  font-style: italic;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
 .showcase-intro {
   max-width: 900px;
   margin: 30px auto 0;
-  padding: 22px 0 24px;
-  border-top: 2px solid #8b0000;
+  padding: 16px 0 16px;
 }
 
 .course-description {
   max-width: 780px;
   margin: 0 auto 18px;
   color: var(--muted);
-  font-size: 1.02rem;
+  font-size: 1.08rem;
   line-height: 1.65;
   text-align: left;
 }
@@ -87,33 +115,38 @@ h1 {
 .techniques-covered {
   max-width: 780px;
   margin: 0 auto;
-  color: var(--ink);
-  font-size: 0.96rem;
+  color: var(--muted);
+  font-size: 1.08rem;
   line-height: 1.6;
   text-align: left;
+}
+
+.techniques-covered strong {
+  color: #8b0000;
 }
 
 .institution {
   width: 100%;
   max-width: 780px;
   margin: 4px auto 0;
-  color: #000000;
+  color: var(--muted);
   font-size: 1.08rem;
   letter-spacing: 0.035em;
-  text-align: left;
+  text-align: center;
 }
 
 .department {
   width: 100%;
   max-width: 780px;
-  margin: 4px auto 0;
+  margin: 14px auto 0;
+  color: var(--muted);
   font-size: 1.08rem;
-  text-align: left;
+  text-align: center;
 }
 
 .department a,
 .institution a {
-  color: #000000;
+  color: var(--muted);
   font-weight: 400;
   text-decoration: none;
 }
@@ -135,7 +168,7 @@ h1 {
   max-width: 780px;
   margin-right: auto;
   margin-left: auto;
-  margin-top: 38px;
+  margin-top: 16px;
   margin-bottom: 0;
   padding: 0;
   text-align: left;
@@ -163,7 +196,7 @@ h1 {
 
 .instructor-details a {
   color: #000000;
-  font-weight: 600;
+  font-weight: 400;
   text-decoration: none;
 }
 
@@ -180,6 +213,20 @@ h1 {
 .team-role {
   color: #8b0000;
   font-weight: 650;
+}
+
+.project-category {
+  margin: 0 0 16px;
+  max-width: 900px;
+  margin-right: auto;
+  margin-left: auto;
+  padding: 16px 0 10px;
+  border-bottom: 2px solid var(--line);
+  color: var(--ink);
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-align: center;
 }
 
 .project-grid {
