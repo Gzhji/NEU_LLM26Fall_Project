@@ -16,79 +16,105 @@
     </header>
 
     <section class="course-info" aria-label="Course information">
-      <h2 class="semester-heading">2026 Fall <span>First Semester Offered! 🎉🎉🎉</span></h2>
-      <section class="instructors" aria-label="Course instructors and teaching assistants">
-        <div class="instructor-details">
-          <p><span class="team-role">Course Instructor:</span><a href="https://gzhji.github.io/index.html">Guanzhou Ji</a></p>
-          <p>
-            <span class="team-role">Teaching Assistant(s):</span>
-            <a href="https://www.linkedin.com/in/xiaoya-wang/">Xiaoya Wang</a>
-            <span class="name-separator" aria-hidden="true">,</span>
-            <a href="https://www.linkedin.com/in/lasyapriyakatkam/">Lasya Priya Patkam</a>
-          </p>
-        </div>
-      </section>
+      <p class="first-semester">First Semester Offered! 🎉🎉🎉</p>
+      <div class="semester-info">
+        <h2 class="semester-heading">Fall 2026</h2>
+        <section class="instructors" aria-label="Course instructors and teaching assistants">
+          <div class="instructor-details">
+            <p><span class="team-role">Course Instructor:</span><a href="https://gzhji.github.io/index.html">Guanzhou Ji</a></p>
+            <p>
+              <span class="team-role">Teaching Assistant(s):</span>
+              <a href="https://www.linkedin.com/in/xiaoya-wang/">Xiaoya Wang</a>
+              <span class="name-separator" aria-hidden="true">,</span>
+              <a href="https://www.linkedin.com/in/lasyapriyakatkam/">Lasya Priya Patkam</a>
+            </p>
+          </div>
+        </section>
+      </div>
       <section class="showcase-intro" aria-labelledby="showcase-title">
         <h2 class="intro" id="showcase-title">Course Description</h2>
-        <p class="course-description">While general-purpose Large Language Models (LLMs) excel at broad conversational tasks, they often lack the precise knowledge, reasoning, or behavioral constraints required for specialized applications (e.g., domain-specific tutoring, technical documentation assistants, interactive storytelling agents, or workflow automation tools).</p>
-        <p class="techniques-covered"><strong>Topics covered:</strong> Knowledge Augmentation &amp; Retrieval; Model Adaptation &amp; Fine-Tuning; Model Optimization &amp; Distillation; and Agentic Workflows &amp; Tool Use.</p>
+        <div class="course-description-content">
+          <p class="course-description">This course explores the frontier of semantic understanding in Large Language Models (LLMs), with a focus on processing sophisticated, high-volume information where context is often fragmented across textual and visual data. While existing LLMs excel at short-form interaction, real-world enterprise scenarios demand AI agents capable of synthesizing interconnected context and linking technical prose with figures, tables, and cross-referenced content. The course emphasizes hands-on development of LLM applications that move beyond simple prompting toward autonomous information synthesis and hierarchical context management.</p>
+          <p class="techniques-covered"><strong>Topics covered:</strong> Knowledge Augmentation &amp; Retrieval, Model Adaptation &amp; Fine-Tuning, Model Optimization &amp; Distillation, and Agentic Workflows &amp; Tool Use.</p>
+        </div>
       </section>
     </section>
     <section aria-label="Final project showcase">
-      <h2 class="project-category">Domain-Specific Chatbot</h2>
-      <div class="project-grid" id="project-grid"></div>
+      <div class="project-intro">
+        <h2 class="project-category">Final Project Showcase</h2>
+        <p class="course-description">Explore student projects grouped by their primary topic, from long-document processing and 3D vision to agentic workflows and visual generation.</p>
+      </div>
+      <div id="project-topics"></div>
     </section>
   </main>
 
   <script src="projects-data.js"></script>
   <script>
-    const projects = window.PROJECTS;
-    const projectGrid = document.querySelector("#project-grid");
+    const categories = window.PROJECT_CATEGORIES;
+    const projectTopics = document.querySelector("#project-topics");
 
-    if (projects.length === 0) {
+    if (categories.length === 0) {
       const emptyState = document.createElement("p");
       emptyState.textContent = "No student folders were found in the demo folder.";
-      projectGrid.append(emptyState);
+      projectTopics.append(emptyState);
     }
 
-    for (const project of projects) {
-      const card = document.createElement("article");
-      card.className = "project-card";
+    for (const [index, category] of categories.entries()) {
+      const topicSection = document.createElement("section");
+      topicSection.className = "project-topic";
 
-      let media;
-      if (project.video) {
-        media = document.createElement("video");
-        media.controls = true;
-        media.preload = "metadata";
-        media.playsInline = true;
-        media.src = project.video
-          .split("/")
-          .map((segment) => encodeURIComponent(segment))
-          .join("/");
-        media.setAttribute("aria-label", `${project.title || project.student} project video`);
-      } else {
-        media = document.createElement("div");
-        media.className = "video-placeholder";
-        media.setAttribute("role", "status");
-        media.textContent = "No video found for this project.";
+      const topicHeading = document.createElement("h3");
+      topicHeading.className = "topic-heading";
+      topicHeading.id = `project-topic-${index + 1}`;
+      topicHeading.textContent = category.topic;
+      topicSection.setAttribute("aria-labelledby", topicHeading.id);
+      topicSection.append(topicHeading);
+
+      const projectGrid = document.createElement("div");
+      projectGrid.className = "project-grid";
+
+      for (const project of category.projects) {
+        const card = document.createElement("article");
+        card.className = "project-card";
+
+        let media;
+        if (project.video) {
+          media = document.createElement("video");
+          media.controls = true;
+          media.preload = "metadata";
+          media.playsInline = true;
+          media.src = project.video
+            .split("/")
+            .map((segment) => encodeURIComponent(segment))
+            .join("/");
+          media.setAttribute("aria-label", `${project.title || project.student} project video`);
+        } else {
+          media = document.createElement("div");
+          media.className = "video-placeholder";
+          media.setAttribute("role", "status");
+          media.textContent = "No video found for this project.";
+        }
+
+        const info = document.createElement("div");
+        info.className = "project-info";
+
+        const title = document.createElement("h4");
+        title.textContent = project.title || "Project title not provided";
+
+        const student = document.createElement("p");
+        student.className = "student";
+
+        const name = document.createElement("span");
+        name.textContent = project.student;
+
+        student.append(name);
+        info.append(title, student);
+        card.append(media, info);
+        projectGrid.append(card);
       }
 
-      const info = document.createElement("div");
-      info.className = "project-info";
-
-      const title = document.createElement("h3");
-      title.textContent = project.title || "Project title not provided";
-
-      const student = document.createElement("p");
-      student.className = "student";
-
-      const name = document.createElement("span");
-      name.textContent = project.student;
-
-      student.append(name);
-      info.append(title, student);
-      card.append(media, info);
-      projectGrid.append(card);
+      topicSection.append(projectGrid);
+      projectTopics.append(topicSection);
     }
   </script>
 </body>

@@ -1,32 +1,122 @@
-window.PROJECTS = [
+window.PROJECT_CATEGORIES = [
   {
-    "student": "Aditi Kela",
-    "title": "TravelScout: Plan, Execute, Write. A Grounded Group Trip Chatbot with Controllable Memory",
-    "video": "demo/Aditi Kela/demo.mp4"
+    "topic": "Long-Document Processing",
+    "projects": [
+      {
+        "student": "Hoi Shan Tang",
+        "title": "Finance Report Buddy: Plain-English Answers About U.S. Company Annual Reports Using RAG",
+        "video": "demo/Hoi Shan Tang/A5_Phase2_Demo_HoiShanTang.mp4"
+      },
+      {
+        "student": "Tianyue Gao",
+        "title": "LeaseLens: A Statute-Grounded Agentic Assistant for Understanding and Comparing Residential Leases in Seattle",
+        "video": "demo/Tianyue Gao/LeaseLens_demo.mp4"
+      }
+    ]
   },
   {
-    "student": "Jason Wang",
-    "title": "Only One Door Agent: A Tool-Using Level Design Assistant That Proves Its Levels Can Be Completed",
-    "video": "demo/Jason Wang/demo.mp4"
+    "topic": "Evaluation, Reliability & Security",
+    "projects": [
+      {
+        "student": "Qinjian Su",
+        "title": "Fooled by Coincidence? Measuring and Mitigating Distractor Susceptibility in\nLLM Agents for Root Cause Analysis",
+        "video": "demo/Qinjian Su/Demo video.mp4"
+      },
+      {
+        "student": "Yuanhao Cao",
+        "title": "VulnScout: Tool-Grounded Vulnerability Triage with a Deterministic Core, and Fine-Tuning a Small Model to Use It",
+        "video": "demo/Yuanhao Cao/VulnScout_Demo.compressed.mp4"
+      }
+    ]
   },
   {
-    "student": "Jiarong Chen",
-    "title": "FitFuel A Cost-Efficient, Verified Agentic Assistant for Personalized Fitness and Nutrition Planning",
-    "video": "demo/Jiarong Chen/FitFuel_Demo.mp4"
+    "topic": "Agentic Workflows & Creative Tools",
+    "projects": [
+      {
+        "student": "Haogeng Hu",
+        "title": "Course Studio: A Distributed Multi-Agent System for Grounded, Reviewed, and Editable Course Creation",
+        "video": "demo/Haogeng Hu/Demo of Haogeng Hu.mp4"
+      },
+      {
+        "student": "Jason Wang",
+        "title": "Only One Door Agent: A Tool-Using Level Design Assistant That Proves Its Levels Can Be Completed",
+        "video": "demo/Jason Wang/demo.mp4"
+      },
+      {
+        "student": "Jingtian Zhu",
+        "title": "KnobTalk: A Domain-Specific Game Companion Chatbot that Turns Players\u2019 Words into Safe In-Game Adaptation",
+        "video": "demo/Jingtian Zhu/KnobTalk_demo.compressed.mp4"
+      }
+    ]
   },
   {
-    "student": "Qinjian Su",
-    "title": "Fooled by Coincidence? Measuring and Mitigating Distractor Susceptibility in\nLLM Agents for Root Cause Analysis",
-    "video": "demo/Qinjian Su/Demo video.mp4"
+    "topic": "Domain-Specific Assistants",
+    "projects": [
+      {
+        "student": "Aditi Kela",
+        "title": "TravelScout: Plan, Execute, Write. A Grounded Group Trip Chatbot with Controllable Memory",
+        "video": "demo/Aditi Kela/demo.mp4"
+      },
+      {
+        "student": "Aparajita Sharma",
+        "title": "AgentIsOnCall: Can a Distilled 7B Agent Match a Frontier LLM\nat Diagnosing Production Outages?",
+        "video": "demo/Aparajita Sharma/Screen Recording 2026-12-14 at 6.56.10\u202fpm.mp4"
+      },
+      {
+        "student": "Jiarong Chen",
+        "title": "FitFuel: A Cost-Efficient, Verified Agentic Assistant for Personalized Fitness and Nutrition Planning",
+        "video": "demo/Jiarong Chen/FitFuel_Demo.mp4"
+      },
+      {
+        "student": "Neha Kumari",
+        "title": "MedBridge: A Policy-Grounded, Human-in-the-Loop LLM Agent and Chatbot for Healthcare Prior Authorization",
+        "video": "demo/Neha Kumari/Kumari_Neha_MedBridge_demo.mp4"
+      },
+      {
+        "student": "Qingyi Mo",
+        "title": "Portfolio Copilot: A Provenance-Grounded Assistant for Portfolio Diagnosis",
+        "video": "demo/Qingyi Mo/Assignment 5 demo video__MoQingyi.mp4"
+      },
+      {
+        "student": "Zhuolun Miao",
+        "title": "Trading Secretary: A Tool-Grounded Stock Research Chatbot with Numeric Claim Verification",
+        "video": "demo/Zhuolun Miao/A5_Demo_ZhuolunMiao.mp4"
+      }
+    ]
   },
   {
-    "student": "Tian Wang",
-    "title": "Layered Director Notes for Facial Motion Generation",
-    "video": "demo/Tian Wang/TianWang_Assignment5_demovideo.mp4"
+    "topic": "3D Vision & Spatial Computing",
+    "projects": [
+      {
+        "student": "Bowen Shi",
+        "title": "MoVE: Verified Multi-Turn Agentic Editing of Real 3D Scans",
+        "video": "demo/Bowen Shi/BowenShi_demo.mp4"
+      }
+    ]
   },
   {
-    "student": "Tianyue Gao",
-    "title": "LeaseLens: A Statute-Grounded Agentic Assistant for Understanding and Comparing Residential Leases in Seattle",
-    "video": "demo/Tianyue Gao/LeaseLens_demo.mp4"
+    "topic": "Visual Generation & Editing",
+    "projects": [
+      {
+        "student": "Fufan Lu",
+        "title": "ChronoChat: A Physics-Grounded Conversational Agent that Changes the Time of Day in Outdoor Photos",
+        "video": "demo/Fufan Lu/ChronoChat_demo.mp4"
+      },
+      {
+        "student": "Panpan Lai",
+        "title": "PromptCraft: An Evaluation-Driven Agentic Chatbot for Text-to-Image Creation",
+        "video": "demo/Panpan Lai/PromptCraft_demo.mp4"
+      },
+      {
+        "student": "Tian Wang",
+        "title": "Layered Director Notes for Facial Motion Generation",
+        "video": "demo/Tian Wang/TianWang_Assignment5_demovideo.mp4"
+      },
+      {
+        "student": "Xiaopan Chu",
+        "title": "HDR Studio, a Domain-Specific Chatbot for HDR Image Generation",
+        "video": "demo/Xiaopan Chu/HDRStudio_demo.mp4"
+      }
+    ]
   }
 ];
