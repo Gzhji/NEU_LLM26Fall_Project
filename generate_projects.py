@@ -22,13 +22,14 @@ TOPIC_RULES = (
         ("annual report", "lease", "statute", "long document", "financial filing"),
     ),
     (
-        "Visual Generation & Editing",
+        "Visual Intelligence & Generation",
         (
             "image generation",
             "text-to-image",
             "outdoor photos",
             "facial motion generation",
             "hdr image",
+            "vision-guided",
         ),
     ),
     (
@@ -47,7 +48,7 @@ TOPIC_ORDER = (
     "Agentic Workflows & Creative Tools",
     DEFAULT_TOPIC,
     "3D Vision & Spatial Computing",
-    "Visual Generation & Editing",
+    "Visual Intelligence & Generation",
 )
 
 

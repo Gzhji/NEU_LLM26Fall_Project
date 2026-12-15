@@ -59,7 +59,7 @@ window.PROJECT_CATEGORIES = [
       },
       {
         "student": "Aparajita Sharma",
-        "title": "AgentIsOnCall: Can a Distilled 7B Agent Match a Frontier LLM\nat Diagnosing Production Outages?",
+        "title": "AgentIsOnCall: Can a Distilled 7B Agent Match a Frontier LLM at Diagnosing Production Outages?",
         "video": "demo/Aparajita Sharma/Screen Recording 2026-12-14 at 6.56.10\u202fpm.mp4"
       },
       {
@@ -95,7 +95,7 @@ window.PROJECT_CATEGORIES = [
     ]
   },
   {
-    "topic": "Visual Generation & Editing",
+    "topic": "Visual Intelligence & Generation",
     "projects": [
       {
         "student": "Fufan Lu",
@@ -116,6 +116,11 @@ window.PROJECT_CATEGORIES = [
         "student": "Xiaopan Chu",
         "title": "HDR Studio, a Domain-Specific Chatbot for HDR Image Generation",
         "video": "demo/Xiaopan Chu/HDRStudio_demo.mp4"
+      },
+      {
+        "student": "Xuan Zeng",
+        "title": "TradeLink Assist: A Vision-Guided, Confirmation-Gated Conversational Workflow for Home Repair Booking",
+        "video": "demo/Xuan Zeng/demo_XuanZeng.mp4"
       }
     ]
   }
