@@ -1,0 +1,1 @@
+Course Studio: A Distributed Multi-Agent System for Grounded, Reviewed, and Editable Course Creation
