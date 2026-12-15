@@ -1,0 +1,1 @@
+Trading Secretary: A Tool-Grounded Stock Research Chatbot with Numeric Claim Verification
