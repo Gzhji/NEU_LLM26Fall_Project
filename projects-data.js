@@ -63,6 +63,16 @@ window.PROJECT_CATEGORIES = [
         "video": "demo/Aparajita Sharma/Screen Recording 2026-12-14 at 6.56.10\u202fpm.mp4"
       },
       {
+        "student": "Diwen Xu",
+        "title": "MemeMate: Gesture- and Context-Aware Meme Recommendation with Retrieval",
+        "video": "demo/Diwen Xu/INFO7375_FinalAssignment_DiwenXu.mp4"
+      },
+      {
+        "student": "Hungsheng Liu",
+        "title": "AI Supply Chain Radar: Testing Investment Narratives Against Source-Grounded Supply-Chain Evidence",
+        "video": "demo/Hungsheng Liu/INFO7375_A5_Phase2_HongshengLiu_demo-4.mp4"
+      },
+      {
         "student": "Jiarong Chen",
         "title": "FitFuel: A Cost-Efficient, Verified Agentic Assistant for Personalized Fitness and Nutrition Planning",
         "video": "demo/Jiarong Chen/FitFuel_Demo.mp4"
@@ -78,6 +88,11 @@ window.PROJECT_CATEGORIES = [
         "video": "demo/Qingyi Mo/Assignment 5 demo video__MoQingyi.mp4"
       },
       {
+        "student": "Yuyang Xie",
+        "title": "CareAccess: A Conversational GIS Assistant for Healthcare Accessibility",
+        "video": "demo/Yuyang Xie/Demo video .mp4"
+      },
+      {
         "student": "Zhuolun Miao",
         "title": "Trading Secretary: A Tool-Grounded Stock Research Chatbot with Numeric Claim Verification",
         "video": "demo/Zhuolun Miao/A5_Demo_ZhuolunMiao.mp4"
@@ -85,18 +100,13 @@ window.PROJECT_CATEGORIES = [
     ]
   },
   {
-    "topic": "3D Vision & Spatial Computing",
+    "topic": "Visual Computing",
     "projects": [
       {
         "student": "Bowen Shi",
         "title": "MoVE: Verified Multi-Turn Agentic Editing of Real 3D Scans",
         "video": "demo/Bowen Shi/BowenShi_demo.mp4"
-      }
-    ]
-  },
-  {
-    "topic": "Visual Intelligence & Generation",
-    "projects": [
+      },
       {
         "student": "Fufan Lu",
         "title": "ChronoChat: A Physics-Grounded Conversational Agent that Changes the Time of Day in Outdoor Photos",

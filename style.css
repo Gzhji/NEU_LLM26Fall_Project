@@ -252,16 +252,21 @@ h1 {
 }
 
 .project-topic {
+  margin-top: 72px;
+}
+
+#project-topics > .project-topic:first-child {
   margin-top: 28px;
-  padding-top: 18px;
-  border-top: 2px solid var(--line);
 }
 
 .topic-heading {
-  margin: 0 0 16px;
-  color: var(--ink);
+  margin: 0 0 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--line);
+  color: #8b0000;
   font-size: 1.2rem;
   font-weight: 700;
+  text-align: center;
 }
 
 .project-grid {

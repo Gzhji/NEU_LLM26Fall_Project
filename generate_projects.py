@@ -14,16 +14,16 @@ MAX_VIDEO_BYTES = 4 * 1024 * 1024
 
 TOPIC_RULES = (
     (
-        "3D Vision & Spatial Computing",
-        ("3d", "3d scan", "spatial", "point cloud"),
-    ),
-    (
         "Long-Document Processing",
         ("annual report", "lease", "statute", "long document", "financial filing"),
     ),
     (
-        "Visual Intelligence & Generation",
+        "Visual Computing",
         (
+            "3d",
+            "3d scan",
+            "spatial",
+            "point cloud",
             "image generation",
             "text-to-image",
             "outdoor photos",
@@ -47,8 +47,7 @@ TOPIC_ORDER = (
     "Evaluation, Reliability & Security",
     "Agentic Workflows & Creative Tools",
     DEFAULT_TOPIC,
-    "3D Vision & Spatial Computing",
-    "Visual Intelligence & Generation",
+    "Visual Computing",
 )
 
 
