@@ -63,6 +63,11 @@ window.PROJECT_CATEGORIES = [
         "video": "demo/Aparajita Sharma/Screen Recording 2026-12-14 at 6.56.10\u202fpm.mp4"
       },
       {
+        "student": "Chih-Liang Wang",
+        "title": "SlopeSense: A Retrieval-Augmented Chatbot for Lift-Level Ski Recommendations on the Ikon Pass",
+        "video": "demo/Chih-Liang Wang/demo video.mp4"
+      },
+      {
         "student": "Diwen Xu",
         "title": "MemeMate: Gesture- and Context-Aware Meme Recommendation with Retrieval",
         "video": "demo/Diwen Xu/INFO7375_FinalAssignment_DiwenXu.mp4"
@@ -78,6 +83,11 @@ window.PROJECT_CATEGORIES = [
         "video": "demo/Jiarong Chen/FitFuel_Demo.mp4"
       },
       {
+        "student": "Lingli Yang",
+        "title": "PermitPilot: A Grounded Assistant for Reading Seattle Building-Permit Correction Letters",
+        "video": "demo/Lingli Yang/A5_demo_LingliYang.mp4"
+      },
+      {
         "student": "Neha Kumari",
         "title": "MedBridge: A Policy-Grounded, Human-in-the-Loop LLM Agent and Chatbot for Healthcare Prior Authorization",
         "video": "demo/Neha Kumari/Kumari_Neha_MedBridge_demo.mp4"
@@ -88,9 +98,19 @@ window.PROJECT_CATEGORIES = [
         "video": "demo/Qingyi Mo/Assignment 5 demo video__MoQingyi.mp4"
       },
       {
+        "student": "Shancheng Mi & Shizhao Han",
+        "title": "ChangYi: A Long-Term-Memory Companion Chatbot with Verified Memory Writes, Tiered Retrieval, and Tool Use",
+        "video": "demo/Shancheng Mi & Shizhao Han/ChangYi_Demo.mp4"
+      },
+      {
         "student": "Yuyang Xie",
         "title": "CareAccess: A Conversational GIS Assistant for Healthcare Accessibility",
         "video": "demo/Yuyang Xie/Demo video .mp4"
+      },
+      {
+        "student": "Zheng Tang",
+        "title": "AutoCare AI: Evidence-Grounded Vehicle Maintenance Support with Source-Aware Retrieval and Tool Routing",
+        "video": "demo/Zheng Tang/AutoCareAI_Phase2_Offline_Demo_2min.mp4"
       },
       {
         "student": "Zhuolun Miao",
