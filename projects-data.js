@@ -1,35 +1,5 @@
 window.PROJECT_CATEGORIES = [
   {
-    "topic": "Long-Document Processing",
-    "projects": [
-      {
-        "student": "Hoi Shan Tang",
-        "title": "Finance Report Buddy: Plain-English Answers About U.S. Company Annual Reports Using RAG",
-        "video": "demo/Hoi Shan Tang/A5_Phase2_Demo_HoiShanTang.mp4"
-      },
-      {
-        "student": "Tianyue Gao",
-        "title": "LeaseLens: A Statute-Grounded Agentic Assistant for Understanding and Comparing Residential Leases in Seattle",
-        "video": "demo/Tianyue Gao/LeaseLens_demo.mp4"
-      }
-    ]
-  },
-  {
-    "topic": "Evaluation, Reliability & Security",
-    "projects": [
-      {
-        "student": "Qinjian Su",
-        "title": "Fooled by Coincidence? Measuring and Mitigating Distractor Susceptibility in\nLLM Agents for Root Cause Analysis",
-        "video": "demo/Qinjian Su/Demo video.mp4"
-      },
-      {
-        "student": "Yuanhao Cao",
-        "title": "VulnScout: Tool-Grounded Vulnerability Triage with a Deterministic Core, and Fine-Tuning a Small Model to Use It",
-        "video": "demo/Yuanhao Cao/VulnScout_Demo.compressed.mp4"
-      }
-    ]
-  },
-  {
     "topic": "Agentic Workflows & Creative Tools",
     "projects": [
       {
@@ -151,6 +121,36 @@ window.PROJECT_CATEGORIES = [
         "student": "Xuan Zeng",
         "title": "TradeLink Assist: A Vision-Guided, Confirmation-Gated Conversational Workflow for Home Repair Booking",
         "video": "demo/Xuan Zeng/demo_XuanZeng.mp4"
+      }
+    ]
+  },
+  {
+    "topic": "Long-Document Processing",
+    "projects": [
+      {
+        "student": "Hoi Shan Tang",
+        "title": "Finance Report Buddy: Plain-English Answers About U.S. Company Annual Reports Using RAG",
+        "video": "demo/Hoi Shan Tang/A5_Phase2_Demo_HoiShanTang.mp4"
+      },
+      {
+        "student": "Tianyue Gao",
+        "title": "LeaseLens: A Statute-Grounded Agentic Assistant for Understanding and Comparing Residential Leases in Seattle",
+        "video": "demo/Tianyue Gao/LeaseLens_demo.mp4"
+      }
+    ]
+  },
+  {
+    "topic": "Evaluation, Reliability & Security",
+    "projects": [
+      {
+        "student": "Qinjian Su",
+        "title": "Fooled by Coincidence? Measuring and Mitigating Distractor Susceptibility in\nLLM Agents for Root Cause Analysis",
+        "video": "demo/Qinjian Su/Demo video.mp4"
+      },
+      {
+        "student": "Yuanhao Cao",
+        "title": "VulnScout: Tool-Grounded Vulnerability Triage with a Deterministic Core, and Fine-Tuning a Small Model to Use It",
+        "video": "demo/Yuanhao Cao/VulnScout_Demo.compressed.mp4"
       }
     ]
   }

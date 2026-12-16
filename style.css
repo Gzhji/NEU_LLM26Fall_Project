@@ -142,6 +142,10 @@ h1 {
   color: #8b0000;
 }
 
+.course-description-title {
+  color: #8b0000;
+}
+
 .institution {
   width: 100%;
   max-width: 780px;
@@ -248,6 +252,15 @@ h1 {
   font-size: 1.35rem;
   font-weight: 700;
   letter-spacing: -0.02em;
+  text-align: left;
+}
+
+.project-description-title {
+  max-width: 780px;
+  margin: 0 0 8px;
+  color: #8b0000;
+  font-size: 1.08rem;
+  line-height: 1.35;
   text-align: left;
 }
 
