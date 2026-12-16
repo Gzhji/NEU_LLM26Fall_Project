@@ -1,0 +1,1 @@
+SlopeSense: A Retrieval-Augmented Chatbot for Lift-Level Ski Recommendations on the Ikon Pass
