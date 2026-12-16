@@ -60,7 +60,7 @@ window.PROJECT_CATEGORIES = [
       {
         "student": "Aparajita Sharma",
         "title": "AgentIsOnCall: Can a Distilled 7B Agent Match a Frontier LLM at Diagnosing Production Outages?",
-        "video": "demo/Aparajita Sharma/Screen Recording 2026-12-14 at 6.56.10\u202fpm.mp4"
+        "video": "demo/Aparajita Sharma/demo.mp4"
       },
       {
         "student": "Chih-Liang Wang",
