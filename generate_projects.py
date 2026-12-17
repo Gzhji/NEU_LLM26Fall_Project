@@ -18,7 +18,7 @@ TOPIC_RULES = (
         ("annual report", "lease", "statute", "long document", "financial filing"),
     ),
     (
-        "Visual Computing",
+        "Content Generation",
         (
             "3d",
             "3d scan",
@@ -43,11 +43,11 @@ TOPIC_RULES = (
 )
 DEFAULT_TOPIC = "Domain-Specific Assistants"
 TOPIC_ORDER = (
-    "Long-Document Processing",
-    "Evaluation, Reliability & Security",
     "Agentic Workflows & Creative Tools",
     DEFAULT_TOPIC,
-    "Visual Computing",
+    "Content Generation",
+    "Long-Document Processing",
+    "Evaluation, Reliability & Security",
 )
 
 
