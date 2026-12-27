@@ -301,7 +301,7 @@ h1 {
   display: block;
   width: 100%;
   aspect-ratio: 16 / 9;
-  background: #17251f;
+  background: #000000;
   object-fit: contain;
 }
 
