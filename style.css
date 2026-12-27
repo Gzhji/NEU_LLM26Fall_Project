@@ -82,7 +82,7 @@ h1 {
 .first-semester {
   max-width: 984px;
   margin: 12px auto 8px;
-  color: #8b0000;
+  color: #ff0000;
   font-size: 1.05rem;
   font-weight: 700;
   font-style: italic;
@@ -232,6 +232,10 @@ h1 {
 .team-role {
   color: #8b0000;
   font-weight: 650;
+}
+
+.instructors .class-detail {
+  color: var(--muted);
 }
 
 .project-intro {
